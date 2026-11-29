@@ -815,3 +815,64 @@ footer {
         font-size: 55px;
     }
 }
+
+/* ===== FIX FOR ABOUT ME AFTER NAVBAR ===== */
+* {
+    box-sizing: border-box;
+}
+
+html, body {
+    overflow-x: hidden;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    padding-top: 70px;
+}
+
+/* Fix ALL sections - About, Skills, etc. */
+section {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 60px 8%;
+    box-sizing: border-box;
+}
+
+/* About Me Specific Fix */
+#about, .about, .about-me {
+    text-align: left;
+    background: #fdf6e8;
+}
+
+#about h2, .about h2 {
+    font-size: 32px;
+    color: #3d0a1e;
+    margin-bottom: 15px;
+}
+
+#about p, .about p {
+    font-size: 17px;
+    line-height: 1.8;
+    color: #333;
+    max-width: 900px;
+    word-wrap: break-word;
+    white-space: normal;
+}
+
+/* Fix Skills also - so it won't get cut off */
+#skills, .skills {
+    text-align: center;
+    background: #fdf6e8;
+    padding: 60px 8%;
+}
+
+.skills-grid, .skills-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    width: 100%;
+}
