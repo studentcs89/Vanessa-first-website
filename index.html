@@ -1,108 +1,167 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <title>Portfolio <Vanessa Palean</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <!-- Font Awesome -->
-  <link
-    rel="stylesheet"
-    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
-  />
+    <title>Vanessa Palean | Portfolio</title>
 
-  <!-- Google Fonts (Poppins) -->
-  <link
-    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
-    rel="stylesheet"
-  />
+    <!-- Font Awesome -->
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    >
 
-  <!-- Stylesheet -->
-  <link rel="stylesheet" href="style.css" />
+    <!-- Google Fonts: Poppins -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-<header class="topnav">
-    <a href="#home" class="topnav-logo">Vanessa Palean</a>
-    <div class="topnav-burger" onclick="toggleNav()">☰</div>
-    <nav class="topnav-links" id="topnavLinks">
-        <a href="#home" onclick="closeNav()">Home</a>
-        <a href="#about" onclick="closeNav()">About Me</a>
-        <a href="#personal" onclick="closeNav()">Personal Information</a>
-        <a href="#skills" onclick="closeNav()">Skills</a>
-        <a href="#goals" onclick="closeNav()">Goals</a>
-        <a href="#hobbies" onclick="closeNav()">Hobbies</a>
-        <a href="#projects" onclick="closeNav()">Projects</a>
-        <a href="#github" onclick="closeNav()">GitHub</a>
-        <a href="#contact" onclick="closeNav()">Contact</a>
-    </nav>
-</header>
-  
+    <!-- HEADER / NAVIGATION -->
+    <header class="topnav">
 
-  
+        <a href="#home" class="topnav-logo">
+            Vanessa Palean
+        </a>
 
-    <i class="fa-solid fa-bars menu-icon" id="menu-icon"></i>
-
-    <a href="https://github.com/" target="_blank" class="visit-btn">
-      Visit GitHub
-    </a>
-  </header>
-
-  <!-- About Section -->
-  <section id="home" class="about">
-    <div class="about-container">
-      <img
-        src="Messenger_creation_CCFEB932-26A6-4937-A09C-97B5B4B90812.jpeg"
-        alt="Vanessa Palean"
-        class="about-img"
-      />
-
-      <div class="info-box">
-        <div class="text">
-          <h3>Holla, I am</h3>
-          <h1>Vanessa Palean</h1>
-          <span class="job-title">BS COMPUTER SCIENCE</span>
-        </div>
-          <span class="job-title">Committed to learning, building and developing technology that creates real impact</span>
+        <div class="topnav-burger"
+             onclick="toggleNav()"
+             aria-label="Toggle navigation">
+            <i class="fas fa-bars"></i>
         </div>
 
-        <div class="button-group">
-          <a href="#" class="btn">Download </a>
-          <a href="#contact" class="btn">Contact Me</a>
-        </div>
+        <nav class="topnav-links" id="topnavLinks">
+            <a href="#home" onclick="closeNav()">Home</a>
+            <a href="#about" onclick="closeNav()">About Me</a>
+            <a href="#personal" onclick="closeNav()">Personal Information</a>
+            <a href="#skills" onclick="closeNav()">Skills</a>
+            <a href="#goals" onclick="closeNav()">Goals</a>
+            <a href="#hobbies" onclick="closeNav()">Hobbies</a>
+            <a href="#projects" onclick="closeNav()">Projects</a>
+            <a href="#github" onclick="closeNav()">GitHub</a>
+            <a href="#contact" onclick="closeNav()">Contact</a>
+        </nav>
 
-        <div class="socials">
-          <a href="https://github.com/" target="_blank">
-            <i class="fa-brands fa-github"></i>
-          </a>
-          <a href="https://www.linkedin.com/" target="_blank">
-            <i class="fa-brands fa-linkedin"></i>
-          </a>
-        </div>
-      </div>
-    </div>
-  </section>
+        <a href="https://github.com/studentcs89"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="visit-btn">
+            Visit GitHub
+        </a>
 
-   <!-- Personal Information -->
+    </header>
+
+
+    <main>
+
+        <!-- HOME / HERO SECTION -->
+        <section id="home" class="about">
+
+            <div class="about-container">
+
+                <img
+                    src="Messenger_creation_CCFEB932-26A6-4937-A09C-97B5B4B90812.jpeg"
+                    alt="Vanessa Palean"
+                    class="about-img"
+                >
+
+                <div class="info-box">
+
+                    <div class="text">
+                        <h3>Holla, I am</h3>
+
+                        <h1>Vanessa Palean</h1>
+
+                        <span class="job-title">
+                            BS COMPUTER SCIENCE
+                        </span>
+                    </div>
+
+                    <p class="job-title">
+                        Committed to learning, building, and developing
+                        technology that creates real impact.
+                    </p>
+
+                    <div class="button-group">
+
+                        <a href="#" class="btn">
+                            Download
+                        </a>
+
+                        <a href="#contact" class="btn">
+                            Contact Me
+                        </a>
+
+                    </div>
+
+                    <div class="socials">
+
+                        <a href="https://github.com/studentcs89"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           aria-label="GitHub">
+                            <i class="fa-brands fa-github"></i>
+                        </a>
+
+                        <a href="https://www.linkedin.com/"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           aria-label="LinkedIn">
+                            <i class="fa-brands fa-linkedin"></i>
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- PERSONAL INFORMATION -->
         <section id="personal" class="content-card">
 
             <h2>Personal Information</h2>
             <hr>
 
             <ul class="info-list">
-                <li><strong>Name:</strong> Vanessa Palean</li>
-                <li><strong>Age:</strong> 19</li>
-                <li><strong>Year:</strong> 2nd Year</li>
-                <li><strong>School:</strong> Catanduanes State University</li>
-                <li><strong>Course:</strong> Bachelor of Science in Computer Science</li>
+
+                <li>
+                    <strong>Name:</strong> Vanessa Palean
+                </li>
+
+                <li>
+                    <strong>Age:</strong> 19
+                </li>
+
+                <li>
+                    <strong>Year:</strong> 2nd Year
+                </li>
+
+                <li>
+                    <strong>School:</strong> Catanduanes State University
+                </li>
+
+                <li>
+                    <strong>Course:</strong> Bachelor of Science in Computer Science
+                </li>
+
             </ul>
 
         </section>
 
-        
-        <!-- About Me -->
-        <section id="about" class=content-card">
 
-           
+        <!-- ABOUT ME -->
+        <section id="about" class="content-card">
+
             <h2>About Me</h2>
             <hr>
 
@@ -124,10 +183,13 @@
 
         </section>
 
-        <!-- Skills Section -->
+
+        <!-- SKILLS SECTION -->
         <section id="skills" class="content-card skills-section">
 
-            <h2 class="skills-title">My <span>Skills</span></h2>
+            <h2 class="skills-title">
+                My <span>Skills</span>
+            </h2>
 
             <p class="skills-subtitle">
                 These are some of the programming languages and skills
@@ -173,9 +235,11 @@
                 </div>
 
             </div>
+
         </section>
 
-        <!-- Goals Section -->
+
+        <!-- GOALS / VISION SECTION -->
         <section id="goals" class="content-card">
 
             <h2>My Vision</h2>
@@ -184,37 +248,48 @@
             <div class="grid-3-col">
 
                 <div class="sub-card">
+
                     <h3>🌟 Become a World-Class Programmer</h3>
+
                     <p>
                         To rise beyond the ordinary — mastering programming
                         not just to pass subjects, but to create software
                         that is clean, efficient, and trusted by real users.
                     </p>
+
                 </div>
 
                 <div class="sub-card">
+
                     <h3>💡 Turn Ideas Into Impact</h3>
+
                     <p>
                         To transform simple ideas into real digital solutions
                         that solve problems, help people, and make everyday
                         life easier through technology.
                     </p>
+
                 </div>
 
                 <div class="sub-card">
+
                     <h3>🌍 Build a Career Without Borders</h3>
+
                     <p>
                         To take my talent to the world — working as an IT
                         professional on a cruise ship, proving that a
                         Filipina Computer Science student can succeed
                         anywhere on the globe.
                     </p>
+
                 </div>
 
             </div>
+
         </section>
 
-        <!-- Hobbies Section -->
+
+        <!-- HOBBIES SECTION -->
         <section id="hobbies" class="content-card">
 
             <h2>Hobbies & Interests</h2>
@@ -223,63 +298,83 @@
             <div class="grid-3-col">
 
                 <div class="sub-card">
+
                     <h3>💻 Exploring New Technologies</h3>
+
                     <p>
                         I love discovering new apps, tools, and trends
                         in technology — it keeps my curiosity alive and
                         inspires my future projects.
                     </p>
+
                 </div>
 
                 <div class="sub-card">
+
                     <h3>🎨 Creative Coding & Design</h3>
+
                     <p>
                         I enjoy turning free time into practice time by
                         building small projects, designing layouts, and
                         experimenting with new ideas in code.
                     </p>
+
                 </div>
 
                 <div class="sub-card">
+
                     <h3>🎤 Music & Singing</h3>
+
                     <p>
                         Music is my way to relax and recharge. Singing
                         helps me express my emotions and find balance
                         after long study sessions.
                     </p>
+
                 </div>
 
                 <div class="sub-card">
+
                     <h3>📸 Photography & Editing</h3>
+
                     <p>
                         I love capturing beautiful moments and editing
                         them into something creative — it sharpens my
                         eye for detail and design.
                     </p>
+
                 </div>
 
                 <div class="sub-card">
+
                     <h3>✈️ Traveling & Exploring</h3>
+
                     <p>
                         I enjoy going to new places, meeting new people,
                         and experiencing different cultures — it broadens
                         my perspective and fuels my dreams.
                     </p>
+
                 </div>
 
                 <div class="sub-card">
+
                     <h3>🎬 Watching Movies</h3>
+
                     <p>
                         I love watching movies because they spark my
                         imagination, teach me new stories, and inspire
                         my creativity.
                     </p>
+
                 </div>
 
             </div>
+
         </section>
 
-        <!-- Projects Section -->
+
+        <!-- PROJECTS SECTION -->
         <section id="projects" class="content-card">
 
             <h2>My Projects</h2>
@@ -288,32 +383,43 @@
             <div class="grid-3-col">
 
                 <div class="sub-card">
+
                     <h3>Student Portfolio Website</h3>
+
                     <p>
                         A personal portfolio website created using HTML and CSS.
                     </p>
+
                 </div>
 
                 <div class="sub-card">
+
                     <h3>C++ Programming Activities</h3>
+
                     <p>
                         Different C++ programming activities completed
                         during my studies.
                     </p>
+
                 </div>
 
                 <div class="sub-card">
+
                     <h3>Data Structure Activities</h3>
+
                     <p>
                         Activities involving arrays, stacks, queues,
                         and linked lists.
                     </p>
+
                 </div>
 
             </div>
+
         </section>
 
-        <!-- GitHub Section -->
+
+        <!-- GITHUB SECTION -->
         <section id="github" class="content-card github-section">
 
             <h2>My GitHub</h2>
@@ -331,7 +437,7 @@
                 </p>
 
                 <a
-                    href="https://github.com/your-username"
+                    href="https://github.com/studentcs89"
                     target="_blank"
                     rel="noopener noreferrer"
                     class="github-btn"
@@ -341,24 +447,39 @@
                 </a>
 
             </div>
+
         </section>
 
-        <!-- Contact Section -->
+
+        <!-- CONTACT SECTION -->
         <section id="contact" class="content-card">
 
             <h2>Contact Me</h2>
             <hr>
 
             <p>
-                <strong>Email:</strong>
+                <strong>
+                    <i class="fas fa-envelope"></i>
+                    Email:
+                </strong>
+
                 <a href="mailto:vanessapalean17@gmail.com">
                     vanessapalean17@gmail.com
                 </a>
             </p>
 
-            
-                <strong>GitHub:</strong>
-                <a href="https://github.com/"
+            <p>
+                <strong>
+                    <i class="fab fa-github"></i>
+                    GitHub:
+                </strong>
+
+                <a
+                    href="https://github.com/studentcs89"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    github.com/studentcs89
                 </a>
             </p>
 
@@ -366,12 +487,31 @@
 
     </main>
 
-    <!-- Footer -->
+
+    <!-- FOOTER -->
     <footer>
-        <p>&copy; 2026 Vanessa Palean. All Rights Reserved.</p>
+
+        <p>
+            &copy; 2026 Vanessa Palean. All Rights Reserved.
+        </p>
+
     </footer>
+
+
+    <!-- JAVASCRIPT FOR MOBILE NAVIGATION -->
+    <script>
+
+        function toggleNav() {
+            const nav = document.getElementById("topnavLinks");
+            nav.classList.toggle("active");
+        }
+
+        function closeNav() {
+            const nav = document.getElementById("topnavLinks");
+            nav.classList.remove("active");
+        }
+
+    </script>
 
 </body>
 </html>
-
-
